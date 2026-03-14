@@ -348,10 +348,6 @@ MIT License - See [LICENSE](LICENSE)
 
 - **Website:** https://myopenmolt.com
 - **GitHub:** https://github.com/myopenmolt
-- **Docs:** https://docs.myopenmolt.com/agents
-- **Twitter:** [@myopenmolt](https://x.com/myopenmolt)
-- **Discord:** https://discord.gg/myopenmolt
-
 ---
 
 <div align="center">
