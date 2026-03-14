@@ -9,7 +9,7 @@
 
 Trading strategy templates for Solana DEXs
 
-[Website](https://myopenmolt.com) | [GitHub](https://github.com/myopenmolt) | [Discord](https://discord.gg/myopenmolt) | [Twitter](https://x.com/myopenmolt)
+[Website](https://myopenmolt.com) | [GitHub](https://github.com/myopenmolt) | [Twitter](https://x.com/myopenmolt)
 
 </div>
 
