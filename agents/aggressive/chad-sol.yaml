@@ -1,0 +1,68 @@
+# Chad SOL Trading Agent
+#
+# Risk Level: HIGH
+# Best for: Experienced traders with high risk tolerance
+#
+# Strategy:
+# - Aggressive entries
+# - Holds for larger moves
+# - Multiple positions
+# - Higher volatility tolerance
+
+agent:
+  id: chad-sol
+  name: Chad SOL Trader
+  emoji: "💪"
+  description: Aggressive SOL trading for high risk tolerance traders
+
+personality:
+  risk_tolerance: 85
+  decision_speed: 70
+  analytical_depth: 40
+  adaptability: 60
+  communication_style: colorful
+
+trading:
+  # Position limits
+  max_position_size_sol: 1.0
+  max_positions: 3
+
+  # Risk management
+  stop_loss_percent: 12
+  take_profit_percent: 25
+  trailing_stop_percent: 8
+
+  # Entry requirements
+  min_confidence: 45
+  min_volume_usd: 100000
+
+  # Trading limits
+  max_daily_trades: 30
+  check_interval_seconds: 30
+
+  # Trading pairs
+  pairs:
+    - base: SOL
+      quote: USDC
+    - base: RAY
+      quote: USDC
+    - base: ORCA
+      quote: USDC
+
+# Performance targets
+performance:
+  max_drawdown_target: 20
+  min_win_rate: 48
+  sharpe_ratio_target: 0.8
+
+safety:
+  emergency_stop_on_drawdown: 25
+  require_confirmation: false
+  paper_trading_recommended: true  # Always test first!
+
+# Warning
+warnings:
+  - "⚠️ HIGH RISK AGENT"
+  - "Can experience large drawdowns"
+  - "Not suitable for risk-averse traders"
+  - "Start with paper trading"

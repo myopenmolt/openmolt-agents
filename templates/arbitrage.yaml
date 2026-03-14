@@ -1,0 +1,52 @@
+# Arbitrage Agent Template
+#
+# Use this template to create arbitrage strategies
+
+agent:
+  id: my-arb-agent
+  name: My Arbitrage Agent
+  emoji: "💎"
+  description: Arbitrage opportunities between DEXs
+
+personality:
+  risk_tolerance: 40
+  decision_speed: 95
+  analytical_depth: 90
+  adaptability: 30
+  communication_style: concise
+
+trading:
+  max_position_size_sol: 2.0
+  max_positions: 1
+
+  # Arbitrage specific
+  min_spread_percent: 0.5
+  max_slippage_percent: 0.3
+
+  min_confidence: 80
+  min_volume_usd: 50000
+
+  max_daily_trades: 100
+  check_interval_seconds: 10
+
+  pairs:
+    - base: SOL
+      quote: USDC
+      dexes: [jupiter, raydium, orca]
+
+# Arbitrage configuration
+arbitrage:
+  enabled: true
+  min_profit_sol: 0.01
+  max_execution_time_ms: 5000
+  require_flash_loan: false
+
+performance:
+  max_drawdown_target: 2
+  min_win_rate: 85
+  sharpe_ratio_target: 3.0
+
+safety:
+  emergency_stop_on_drawdown: 5
+  require_confirmation: false
+  paper_trading_recommended: true

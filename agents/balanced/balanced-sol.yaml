@@ -1,0 +1,58 @@
+# Balanced SOL Trading Agent
+#
+# Risk Level: MEDIUM
+# Best for: Intermediate traders
+#
+# Strategy:
+# - Balanced risk/reward approach
+# - Moderate diversification
+# - Flexible entry/exit
+
+agent:
+  id: balanced-sol
+  name: Balanced SOL Trader
+  emoji: "⚖️"
+  description: Balanced trading strategy with moderate risk
+
+personality:
+  risk_tolerance: 50
+  decision_speed: 50
+  analytical_depth: 70
+  adaptability: 50
+  communication_style: detailed
+
+trading:
+  # Position limits
+  max_position_size_sol: 0.5
+  max_positions: 2
+
+  # Risk management
+  stop_loss_percent: 8
+  take_profit_percent: 15
+  trailing_stop_percent: 5
+
+  # Entry requirements
+  min_confidence: 55
+  min_volume_usd: 50000
+
+  # Trading limits
+  max_daily_trades: 20
+  check_interval_seconds: 45
+
+  # Trading pairs
+  pairs:
+    - base: SOL
+      quote: USDC
+    - base: BONK
+      quote: USDC
+
+# Performance targets
+performance:
+  max_drawdown_target: 12
+  min_win_rate: 52
+  sharpe_ratio_target: 1.2
+
+safety:
+  emergency_stop_on_drawdown: 15
+  require_confirmation: false
+  paper_trading_recommended: true

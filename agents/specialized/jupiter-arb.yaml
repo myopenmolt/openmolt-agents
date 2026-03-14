@@ -1,0 +1,67 @@
+# Jupiter Arbitrage Agent
+#
+# Risk Level: LOW-MEDIUM
+# Best for: Arbitrage trading
+#
+# Strategy:
+# - Monitor DEX prices for arbitrage
+# - Execute when spread > threshold
+# - Quick in-and-out trades
+
+agent:
+  id: jupiter-arb
+  name: Jupiter Arbitrage Hunter
+  emoji: "💎"
+  description: DEX arbitrage opportunities via Jupiter aggregator
+
+personality:
+  risk_tolerance: 40
+  decision_speed: 95
+  analytical_depth: 90
+  adaptability: 30
+  communication_style: concise
+
+trading:
+  # Position limits
+  max_position_size_sol: 2.0
+  max_positions: 1  # Only one arb trade at a time
+
+  # Risk management
+  min_spread_percent: 0.5
+  max_slippage_percent: 0.3
+  take_profit_immediate: true
+
+  # Entry requirements
+  min_confidence: 80
+  min_volume_usd: 50000
+
+  # Trading limits
+  max_daily_trades: 100  # Arb can be frequent
+  check_interval_seconds: 10
+
+  # Monitored pairs
+  pairs:
+    - base: SOL
+      quote: USDC
+      dexes: [jupiter, raydium, orca]
+    - base: USDC
+      quote: USDT
+      dexes: [jupiter, raydium]
+
+# Arbitrage specific
+arbitrage:
+  enabled: true
+  min_profit_sol: 0.01  # Minimum profit in SOL
+  max_execution_time_ms: 5000  # Must execute within 5 seconds
+  require_flash_loan: false
+
+# Performance targets
+performance:
+  max_drawdown_target: 2  # Should be very low for arb
+  min_win_rate: 85  # Most arb trades should win
+  sharpe_ratio_target: 3.0
+
+safety:
+  emergency_stop_on_drawdown: 5
+  require_confirmation: false  # Must be fast
+  paper_trading_recommended: true

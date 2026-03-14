@@ -1,0 +1,56 @@
+# DCA (Dollar Cost Average) Agent Template
+#
+# Use this template to create DCA strategies
+
+agent:
+  id: my-dca-agent
+  name: My DCA Agent
+  emoji: "📈"
+  description: Dollar Cost Average accumulation
+
+personality:
+  risk_tolerance: 30
+  decision_speed: 20
+  analytical_depth: 50
+  adaptability: 10
+  communication_style: detailed
+
+trading:
+  dca:
+    enabled: true
+    amount_per_buy_usdc: 10
+    interval_hours: 6
+    max_total_usdc: 1000
+
+  reinvest_dividends: false
+  accumulate_only: true
+
+  max_position_size_sol: 10
+  max_positions: 1
+
+  pairs:
+    - base: SOL
+      quote: USDC
+
+# DCA schedule (when to buy)
+# Runs at these times (UTC)
+dca:
+  schedule:
+    - "00:00"  # Midnight
+    - "06:00"  # 6 AM
+    - "12:00"  # Noon
+    - "18:00"  # 6 PM
+
+  # Skip buys under these conditions
+  skip_on_conditions:
+    high_volatility: true   # Skip if volatility > 10%
+    low_liquidity: true     # Skip if volume is low
+
+performance:
+  max_drawdown_target: 15
+  sharpe_ratio_target: 2.0
+
+safety:
+  emergency_stop_on_drawdown: 50
+  require_confirmation: false
+  paper_trading_recommended: false  # DCA is inherently safe

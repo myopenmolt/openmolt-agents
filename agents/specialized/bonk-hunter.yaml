@@ -1,0 +1,71 @@
+# BONK Hunter Agent
+#
+# Risk Level: HIGH
+# Best for: Memecoin traders, degens (with caution)
+#
+# Strategy:
+# - Specialized for BONK trading
+# - High volatility expected
+# - Quick profits
+
+agent:
+  id: bonk-hunter
+  name: BONK Hunter
+  emoji: "🐕"
+  description: Specialized BONK memecoin trading agent
+
+personality:
+  risk_tolerance: 75
+  decision_speed: 80
+  analytical_depth: 30
+  adaptability: 70
+  communication_style: colorful
+
+trading:
+  # Position limits (smaller due to memecoin volatility)
+  max_position_size_usdc: 50
+  max_positions: 1
+
+  # Risk management (wider for memecoins)
+  stop_loss_percent: 20
+  take_profit_percent: 50
+  trailing_stop_percent: 10
+
+  # Entry requirements (lower for memecoins)
+  min_confidence: 40
+  min_volume_usd: 10000
+
+  # Trading limits
+  max_daily_trades: 15
+  check_interval_seconds: 20
+
+  # Trading pairs
+  pairs:
+    - base: BONK
+      quote: USDC
+    - base: BONK
+      quote: SOL
+
+# Performance targets
+performance:
+  max_drawdown_target: 30
+  min_win_rate: 45
+  sharpe_ratio_target: 0.5
+
+safety:
+  emergency_stop_on_drawdown: 35
+  require_confirmation: true
+  paper_trading_recommended: true
+
+# Memecoin specific
+memecoin_mode:
+  enabled: true
+  max_holding_time_hours: 24
+  profit_taking_at: [25, 50, 100]  # Take partial profits
+
+warnings:
+  - "⚠️ MEMECOIN AGENT"
+  - "Extremely high volatility"
+  - "Can go to zero"
+  - "Never invest more than you can lose"
+  - "Not financial advice"

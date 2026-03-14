@@ -1,0 +1,80 @@
+# Basic Agent Template
+#
+# Use this as a starting point for creating your own agent
+#
+# Instructions:
+# 1. Copy this file to your agent name
+# 2. Update all fields
+# 3. Test with openmolt start --agent <your-file> --paper
+
+agent:
+  id: my-custom-agent
+  name: My Custom Agent
+  emoji: "🤖"
+  description: A brief description of what this agent does
+
+personality:
+  # 0 = very conservative, 100 = very aggressive
+  risk_tolerance: 50
+
+  # 0 = slow/thorough, 100 = fast/impulsive
+  decision_speed: 50
+
+  # 0 = surface level, 100 = deep analysis
+  analytical_depth: 70
+
+  # 0 = fixed strategy, 100 = highly adaptive
+  adaptability: 50
+
+  # How the agent communicates
+  communication_style: detailed  # concise | detailed | colorful
+
+trading:
+  # Maximum position size per trade
+  max_position_size_sol: 0.5
+
+  # Maximum number of concurrent positions
+  max_positions: 2
+
+  # Stop loss percentage
+  stop_loss_percent: 8
+
+  # Take profit percentage (optional)
+  take_profit_percent: 15
+
+  # Trailing stop percentage (optional)
+  trailing_stop_percent: 5
+
+  # Minimum confidence to enter a trade (0-100)
+  min_confidence: 55
+
+  # Minimum 24h volume requirement
+  min_volume_usd: 50000
+
+  # Maximum trades per day
+  max_daily_trades: 20
+
+  # How often to check the market (seconds)
+  check_interval_seconds: 45
+
+  # Trading pairs
+  pairs:
+    - base: SOL
+      quote: USDC
+
+# Performance targets (for backtesting)
+performance:
+  max_drawdown_target: 15
+  min_win_rate: 50
+  sharpe_ratio_target: 1.0
+
+# Safety configuration
+safety:
+  # Emergency stop if drawdown exceeds this
+  emergency_stop_on_drawdown: 20
+
+  # Require confirmation before first trade
+  require_confirmation: false
+
+  # Recommend paper trading first
+  paper_trading_recommended: true

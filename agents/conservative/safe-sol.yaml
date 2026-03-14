@@ -1,0 +1,58 @@
+# Safe SOL Trading Agent
+#
+# Risk Level: LOW
+# Best for: Beginners, risk-averse traders
+#
+# Strategy:
+# - Conservative entry requirements
+# - Tight stop loss
+# - Single position maximum
+# - Focus on capital preservation
+
+agent:
+  id: safe-sol
+  name: Safe SOL Trader
+  emoji: "🛡️"
+  description: Conservative SOL trading with tight risk controls
+
+personality:
+  risk_tolerance: 15
+  decision_speed: 30
+  analytical_depth: 80
+  adaptability: 20
+  communication_style: detailed
+
+trading:
+  # Position limits
+  max_position_size_sol: 0.1
+  max_positions: 1
+
+  # Risk management
+  stop_loss_percent: 5
+  take_profit_percent: 10
+  trailing_stop_percent: 3
+
+  # Entry requirements
+  min_confidence: 70
+  min_volume_usd: 100000
+
+  # Trading limits
+  max_daily_trades: 10
+  check_interval_seconds: 60
+
+  # Trading pairs
+  pairs:
+    - base: SOL
+      quote: USDC
+
+# Performance targets (for backtesting validation)
+performance:
+  max_drawdown_target: 8
+  min_win_rate: 55
+  sharpe_ratio_target: 1.5
+
+# Safety features
+safety:
+  emergency_stop_on_drawdown: 10
+  require_confirmation: true
+  paper_trading_recommended: true
